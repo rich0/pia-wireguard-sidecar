@@ -1,5 +1,5 @@
 # syntax = docker/dockerfile:1.29
-ARG ALPINE_RELEASE=3.24
+ARG ALPINE_RELEASE=3.25
 
 FROM alpine:${ALPINE_RELEASE} AS builder
 
